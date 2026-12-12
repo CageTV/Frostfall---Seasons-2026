@@ -67,7 +67,7 @@ with eight tiers of cold, Windhelm, Whiterun and Solitude no longer stuck at a f
 
 ## Building
 
-- `plugin/`: the SKSE plugin, built in an [alandtse CommonLibSSE-NG](https://github.com/alandtse/CommonLibVR/tree/ng) tree through `plugin/ng.cmake`.
+- `plugin/`: the SKSE plugin, built in an [alandtse CommonLibSSE-NG](https://github.com/alandtse/CommonLibVR/tree/ng) tree through `plugin/ng.cmake`. The older DLL (Skyrim VR and 1.6.1130 and older) is built from the same sources with CharmedBaryon's CommonLibSSE-NG through `plugin/CMakeLists.txt` and `plugin/build.cmd`. Both builds are in `dll/`.
 - `tools/patch_climate.py` builds `src/scripts/_Frost_ClimateSystem.psc` from Frostfall 2026's script and stops if a replacement no longer matches;
   `tools/build_scripts.py` compiles the scripts (edit the paths at its top).
 

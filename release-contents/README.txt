@@ -10,6 +10,8 @@ an SKSE plugin instead of global variables and a plugin file.
 
 **Pre-release.** Built and compiled against Frostfall 2026's scripts; not yet tested in game.
 
+**DLL builds.** The installer's first page picks the DLL: *new* for Skyrim 1.6.1170 and newer (including 1.7.x), *older* for Skyrim VR and 1.6.1130 and older. The older build has not been tested on Skyrim VR.
+
 ## What is in it
 
 | File | What |
